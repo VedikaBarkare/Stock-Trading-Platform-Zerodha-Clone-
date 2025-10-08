@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.4"
+  },
+  "dependencies": {
+    "http-status": "^2.1.0"
+  }
+}
